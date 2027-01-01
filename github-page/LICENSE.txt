@@ -1,0 +1,40 @@
+﻿Nimbus Island
+Copyright (c) 2026 Youssef Shosha. All rights reserved.
+
+You may download the program from the page of the author and use it for free, on
+as many computers of your own as you like.
+
+Without written permission of the author you may not
+
+- publish the program again, under this name or another one, or sell it
+- change the program, or remove or replace the name of the author in it
+- copy its source code, its design or its pictures, or use parts of them in
+  another program
+
+You may share the link to the page of the author with everyone.
+
+The programs and services of others that Nimbus Island uses belong to their
+owners and keep their own licences. See THIRD-PARTY-NOTICES.txt.
+
+The program is provided as it is, without any warranty. The author is not liable
+for damage that comes from using it.
+
+------------------------------------------------------------------------------
+
+Nimbus Island
+حقوق النشر 2026 يوسف شوشة. جميع الحقوق محفوظة.
+
+يمكنك تنزيل البرنامج من صفحة المطوّر واستخدامه مجانًا على كل أجهزتك.
+
+بدون إذن مكتوب من المطوّر لا يجوز لك:
+
+- إعادة نشر البرنامج بهذا الاسم أو بأي اسم آخر، أو بيعه
+- تعديل البرنامج، أو حذف اسم المطوّر منه أو استبداله
+- نسخ الكود أو التصميم أو الصور، أو استخدام أجزاء منها في برنامج آخر
+
+يمكنك مشاركة رابط صفحة المطوّر مع أي شخص.
+
+البرامج والخدمات الأخرى التي يستخدمها Nimbus Island ملك لأصحابها ولها تراخيصها.
+راجع الملف THIRD-PARTY-NOTICES.txt.
+
+البرنامج مقدَّم كما هو دون أي ضمان، والمطوّر غير مسؤول عن أي ضرر ينتج عن استخدامه.
