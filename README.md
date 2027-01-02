@@ -5,7 +5,7 @@ By **Youssef Shosha**
 Windows desktop companion and overlay built in **Rust**, combining a top-of-screen dynamic island, movable glass desktop clock, Dock, custom Launchpad, Control Center, local voice & AI commands, game telemetry, and live updates.
 
 - **Installer**: `NimbusIsland-Setup.exe` ([Windows x64 installer](./NimbusIsland-Setup.exe) · [SHA-256](./NimbusIsland-Setup.exe.sha256))
-- **Latest version**: `6.1.10`
+- **Latest version**: `6.1.16`
 
 ---
 
